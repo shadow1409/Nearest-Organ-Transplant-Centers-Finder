@@ -2,7 +2,7 @@
 
 This project is released under the following custom license:
 
-> **Copyright (c) 2025 [Your Name]**
+> **Copyright (c) 2025 Pavitra Agarwal**
 >
 > Permission is hereby granted to any individual or organization to use,
 > copy, modify, and distribute this software **solely for non-commercial
@@ -37,4 +37,4 @@ This project is released under the following custom license:
 >
 > **Commercial Licensing:**  
 > For permission to use this software in a commercial context, please
-> contact [Your Name] at [your-email@example.com].
+> contact Pavitra Agarwal at pavitraagarwal14@gmail.com.
