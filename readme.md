@@ -354,7 +354,7 @@ will dynamically adjust to more entries.
 ## 📜 License
 
 This project is licensed under a **Custom Non-Commercial License**.  
-See [LICENSE.md](LICENSE.md) for full terms and commercial inquiries.
+See [LICENSE.md](https://github.com/shadow1409/Nearest-Organ-Transplant-Centers-Finder?tab=License-1-ov-file#-license) for full terms and commercial inquiries.
 
 
 ---
