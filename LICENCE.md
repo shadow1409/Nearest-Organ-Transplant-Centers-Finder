@@ -36,5 +36,5 @@ This project is released under the following custom license:
 > OTHER DEALINGS IN THE SOFTWARE.
 >
 > **Commercial Licensing:**  
-> For permission to use this software in a commercial context, please
+> For permission to use this software in a commercial context, please do
 > contact Pavitra Agarwal at pavitraagarwal14@gmail.com.
